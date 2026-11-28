@@ -1,0 +1,36 @@
+{
+  "dataset": "Bank Marketing",
+  "train_rows": 45211,
+  "test_rows": 4521,
+  "columns": [
+    "age",
+    "job",
+    "marital",
+    "education",
+    "default",
+    "balance",
+    "housing",
+    "loan",
+    "contact",
+    "day",
+    "month",
+    "duration",
+    "campaign",
+    "pdays",
+    "previous",
+    "poutcome",
+    "y"
+  ],
+  "target": "y",
+  "train_target_counts": {
+    "no": 39922,
+    "yes": 5289
+  },
+  "test_target_counts": {
+    "no": 4000,
+    "yes": 521
+  },
+  "delimiter": "comma",
+  "index_column": false,
+  "validation": "passed"
+}
